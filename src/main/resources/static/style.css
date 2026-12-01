@@ -1,0 +1,180 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    background: #f5f3ff;
+    color: #292544;
+    padding: 25px;
+}
+
+/* Main Header */
+h1 {
+    background: linear-gradient(135deg, #6c63ff, #8b5cf6);
+    color: white;
+    text-align: center;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 15px;
+    box-shadow: 0 5px 15px rgba(108, 99, 255, 0.2);
+}
+
+h2 {
+    color: #5145a8;
+    margin-bottom: 20px;
+}
+
+h3 {
+    color: #5145a8;
+    margin-bottom: 12px;
+}
+
+/* Sections */
+section,
+form {
+    background: white;
+    padding: 25px;
+    margin: 22px 0;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(50, 40, 100, 0.07);
+}
+
+/* Inputs */
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 15px;
+    border: 1px solid #ddd8f5;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+}
+
+input:focus,
+select:focus {
+    border-color: #7668f5;
+    box-shadow: 0 0 5px rgba(108, 99, 255, 0.2);
+}
+
+label {
+    font-weight: 600;
+    color: #5145a8;
+}
+
+/* Buttons */
+button {
+    background: #6c63ff;
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin: 5px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #5145c7;
+    transform: translateY(-2px);
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background: white;
+}
+
+th {
+    background: #6c63ff;
+    color: white;
+    padding: 14px;
+    text-align: left;
+}
+
+td {
+    padding: 13px;
+    border-bottom: 1px solid #eeeaf8;
+}
+
+tr:hover {
+    background: #f7f5ff;
+}
+
+/* Employee Names */
+.employee-name {
+    color: #5145c7;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.employee-name:hover {
+    text-decoration: underline;
+}
+
+/* Dashboard Cards */
+.dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 18px;
+    margin: 20px 0;
+}
+
+.dashboard-card {
+    background: white;
+    padding: 22px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(50, 40, 100, 0.07);
+    border-left: 5px solid #6c63ff;
+}
+
+.dashboard-card h3 {
+    font-size: 15px;
+}
+
+.dashboard-card p {
+    font-size: 25px;
+    font-weight: bold;
+    color: #6c63ff;
+}
+
+/* Responsive Tables */
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+/* Mobile Design */
+@media (max-width: 768px) {
+
+    body {
+        padding: 12px;
+    }
+
+    h1 {
+        font-size: 22px;
+        padding: 18px;
+    }
+
+    section,
+    form {
+        padding: 16px;
+    }
+
+    button {
+        width: 100%;
+        margin: 6px 0;
+    }
+
+    table {
+        min-width: 650px;
+    }
+}
